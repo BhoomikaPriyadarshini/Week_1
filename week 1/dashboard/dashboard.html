@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <div class="sidebar">
+            <div class="logo">TM</div>
+            <h2>Task Manager</h2>
+
+            <a class="active" href="#">Dashboard</a>
+            <a href="#">My Tasks</a>
+            <a href="#">Completed</a>
+            <a href="#">Pending</a>
+            <a href="#">Settings</a>
+        </div>
+
+        <div class="main">
+
+            <div class="header">
+                <div class="heading-left">
+                    <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+                    <div>
+                        <h1>Dashboard</h1>
+                        <p>Track your weekly task progress</p>
+                    </div>
+                </div>
+
+                <div class="header-right">
+                    <input type="text" placeholder="Search task...">
+                    <button>Add Task</button>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Total Tasks</h3>
+                    <p>24</p>
+                    <span>+4 this week</span>
+                </div>
+
+                <div class="card success">
+                    <h3>Completed</h3>
+                    <p>12</p>
+                    <span>50% completed</span>
+                </div>
+
+                <div class="card warning">
+                    <h3>Pending</h3>
+                    <p>8</p>
+                    <span>Needs attention</span>
+                </div>
+
+                <div class="card danger">
+                    <h3>Overdue</h3>
+                    <p>4</p>
+                    <span>Review today</span>
+                </div>
+            </div>
+
+            <div class="graph-section">
+                <h2>Task Completion</h2>
+
+                <div class="progress-box">
+                    <div class="progress-title">
+                        <p>Completed Tasks</p>
+                        <span>50%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress completed"></div>
+                    </div>
+                </div>
+
+                <div class="progress-box">
+                    <div class="progress-title">
+                        <p>Pending Tasks</p>
+                        <span>35%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress pending"></div>
+                    </div>
+                </div>
+
+                <div class="progress-box">
+                    <div class="progress-title">
+                        <p>Overdue Tasks</p>
+                        <span>15%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress overdue"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="extra-section">
+
+                <div class="calendar-card">
+                    <h2>Mini Calendar</h2>
+                    <div class="date-box">
+                        <h1>03</h1>
+                        <p>May 2026</p>
+                    </div>
+
+                    <h3>Upcoming Deadline</h3>
+                    <p class="deadline">Design Dashboard - 12 May</p>
+                </div>
+
+                <div class="activity-card">
+                    <h2>Recent Activity</h2>
+
+                    <div class="activity completed-activity">
+                        <p>Login page completed</p>
+                    </div>
+
+                    <div class="activity completed-activity">
+                        <p>Signup page completed</p>
+                    </div>
+
+                    <div class="activity pending-activity">
+                        <p>Dashboard pending</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="task-section">
+                <h2>Recent Tasks</h2>
+
+                <table>
+                    <tr>
+                        <th>Task Name</th>
+                        <th>Status</th>
+                        <th>Due Date</th>
+                    </tr>
+
+                    <tr>
+                        <td>Create Login Page</td>
+                        <td><span class="badge done">Completed</span></td>
+                        <td>10 May</td>
+                    </tr>
+
+                    <tr>
+                        <td>Create Signup Page</td>
+                        <td><span class="badge done">Completed</span></td>
+                        <td>11 May</td>
+                    </tr>
+
+                    <tr>
+                        <td>Design Dashboard</td>
+                        <td><span class="badge wait">Pending</span></td>
+                        <td>12 May</td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.querySelector(".dashboard").classList.toggle("hide-sidebar");
+        }
+    </script>
+
+</body>
+</html>
